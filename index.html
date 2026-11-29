@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taquería La Flamita — Pedidos del Salón</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner container">
+      <div class="brand">
+        <span class="flame-badge" aria-hidden="true">🔥</span>
+        <div>
+          <h1>Taquería La Flamita</h1>
+          <p class="hero-sub">Pedidos del salón · Todas las órdenes se preparan al momento</p>
+        </div>
+      </div>
+      <a href="#checkout-panel" class="header-total-pill" id="headerTotalPill">
+        <span class="pill-label">Tu total</span>
+        <strong id="headerTotalAmount">$0</strong>
+      </a>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Categorías del menú">
+    <div class="container nav-inner">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input type="search" id="menuSearch" placeholder="Buscar tacos, orden, gringa, papa..." autocomplete="off" />
+      </div>
+      <div class="category-tabs" id="categoryTabs">
+        <!-- Generado dinámicamente -->
+      </div>
+    </div>
+  </nav>
+
+  <main class="container main-layout">
+    <section class="menu-column" aria-label="Menú de comida y bebidas">
+      <!-- Sección especial: Carne desde $50 -->
+      <section class="menu-section special-section" id="sec-carne-50">
+        <div class="section-header">
+          <div>
+            <span class="tag-special">Fuera del menú</span>
+            <h2>Carne al gusto (desde $50)</h2>
+            <p class="section-sub">Escoge la carne y el monto que quieras pedir (mínimo $50 pesos).</p>
+          </div>
+        </div>
+
+        <div class="special-card">
+          <div class="special-thumb">
+            <img src="assets/img/orden-tacos.jpg" alt="Carne desde $50" loading="lazy" />
+          </div>
+          <div class="special-controls">
+            <div class="field-row">
+              <div class="field">
+                <label for="carne50Type">Tipo de carne</label>
+                <select id="carne50Type"></select>
+              </div>
+              <div class="field">
+                <label for="carne50Amount">Monto ($ MXN, mín. $50)</label>
+                <input type="number" id="carne50Amount" min="50" step="5" value="50" />
+              </div>
+            </div>
+
+            <div class="quick-amounts" aria-label="Montos rápidos">
+              <button type="button" class="chip-btn" data-amount="50">$50</button>
+              <button type="button" class="chip-btn" data-amount="60">$60</button>
+              <button type="button" class="chip-btn" data-amount="80">$80</button>
+              <button type="button" class="chip-btn" data-amount="100">$100</button>
+              <button type="button" class="chip-btn" data-amount="150">$150</button>
+            </div>
+
+            <div class="special-actions">
+              <button type="button" class="btn-secondary" id="addCarne50Btn">+ Agregar carne al pedido</button>
+              <span class="hint-text" id="carne50Error" role="alert"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categorías del menú (renderizadas desde menu-data.js) -->
+      <div id="menuContainer"></div>
+
+      <!-- Sección de Bebidas con <select> -->
+      <section class="menu-section drinks-section" id="sec-bebidas">
+        <div class="section-header">
+          <div>
+            <h2>Bebidas</h2>
+            <p class="section-sub">Selecciona tu refresco, jugo, agua fresca o bebida caliente.</p>
+          </div>
+        </div>
+
+        <div class="drinks-card">
+          <div class="drinks-thumb">
+            <img src="assets/img/bebidas.jpg" alt="Bebidas La Flamita" loading="lazy" />
+          </div>
+          <div class="drinks-controls">
+            <div class="field">
+              <label for="drinkSelect">Tipo de bebida</label>
+              <select id="drinkSelect">
+                <option value="">-- Sin bebida ($0) --</option>
+              </select>
+            </div>
+
+            <div class="drinks-row">
+              <div class="field qty-inline">
+                <label for="drinkQty">Cantidad</label>
+                <div class="stepper">
+                  <button type="button" class="step-btn" id="drinkMinus" aria-label="Menos bebidas">−</button>
+                  <input type="number" id="drinkQty" min="1" max="20" value="1" readonly />
+                  <button type="button" class="step-btn" id="drinkPlus" aria-label="Más bebidas">+</button>
+                </div>
+              </div>
+              <button type="button" class="btn-secondary" id="addExtraDrinkBtn">+ Agregar bebida a la lista</button>
+            </div>
+
+            <p class="hint-small">
+              Si solo quieres una bebida, con seleccionarla arriba ya se suma a tu total. Si quieres más de una bebida diferente, usa el botón <strong>+ Agregar bebida a la lista</strong>.
+            </p>
+
+            <ul class="added-drinks-list" id="addedDrinksList"></ul>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Panel de resumen y envío -->
+    <aside class="checkout-column" id="checkout-panel">
+      <form class="checkout-card" id="orderForm" novalidate>
+        <div class="checkout-header">
+          <h2>Tu Pedido</h2>
+          <button type="button" class="btn-link" id="clearOrderBtn">Limpiar todo</button>
+        </div>
+
+        <div class="field">
+          <label for="studentName">Tu nombre completo <span class="req">*</span></label>
+          <input type="text" id="studentName" name="nombre" placeholder="Ej. Brandon García" required />
+        </div>
+
+        <div class="field">
+          <label>¿Cómo quieres tus tacos / orden?</label>
+          <div class="prep-chips" id="prepChips">
+            <label class="prep-chip"><input type="checkbox" value="Con todo" checked /><span>Con todo</span></label>
+            <label class="prep-chip"><input type="checkbox" value="Sin cebolla" /><span>Sin cebolla</span></label>
+            <label class="prep-chip"><input type="checkbox" value="Sin cilantro" /><span>Sin cilantro</span></label>
+            <label class="prep-chip"><input type="checkbox" value="Con piña" /><span>Con piña</span></label>
+            <label class="prep-chip"><input type="checkbox" value="Sin piña" /><span>Sin piña</span></label>
+            <label class="prep-chip"><input type="checkbox" value="Salsa roja" /><span>Salsa roja</span></label>
+            <label class="prep-chip"><input type="checkbox" value="Salsa verde" /><span>Salsa verde</span></label>
+            <label class="prep-chip"><input type="checkbox" value="Limones extra" /><span>Limones extra</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="orderNotes">Indicaciones extra (opcional)</label>
+          <textarea id="orderNotes" rows="2" placeholder="Ej. Tortillas doradas, salsa aparte, carne bien cocida..."></textarea>
+        </div>
+
+        <div class="cart-box">
+          <div class="cart-title-row">
+            <span>Detalle de tu orden</span>
+            <span class="cart-count" id="cartCount">0 artículos</span>
+          </div>
+          <ul class="cart-items" id="cartItems">
+            <li class="cart-empty">Todavía no seleccionas nada del menú.</li>
+          </ul>
+        </div>
+
+        <div class="total-box">
+          <span>Total a pagar</span>
+          <strong id="grandTotal">$0 MXN</strong>
+        </div>
+
+        <div class="form-alert" id="formAlert" role="alert" hidden></div>
+
+        <button type="submit" class="btn-primary" id="submitBtn">
+          Enviar mi pedido
+        </button>
+
+        <p class="checkout-footnote">
+          Tu pedido se registra automáticamente en la lista del salón. El encargado marcará tu pago cuando entregues el dinero.
+        </p>
+      </form>
+    </aside>
+  </main>
+
+  <!-- Barra inferior fija para móvil -->
+  <div class="mobile-bar" id="mobileBar">
+    <div class="mobile-bar-info">
+      <span id="mobileItemCount">0 artículos</span>
+      <strong id="mobileTotal">$0 MXN</strong>
+    </div>
+    <a href="#checkout-panel" class="btn-primary mobile-bar-btn">Ver y enviar</a>
+  </div>
+
+  <!-- Modal de confirmación -->
+  <div class="modal-backdrop" id="confirmModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-icon">✅</div>
+      <h3 id="modalTitle">¡Pedido enviado!</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-summary" id="modalSummary"></div>
+      <button type="button" class="btn-primary" id="closeModalBtn">Hacer otro pedido</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
