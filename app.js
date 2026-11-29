@@ -566,6 +566,7 @@
   initTabs();
   initCarne50();
   initDrinks();
+  bindMenuEvents();
   renderMenu();
   renderCart();
 })();
