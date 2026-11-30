@@ -39,38 +39,38 @@ const MENU_CATEGORIES = [
     subtitle: "Incluye 4 tacos y papa asada",
     image: "assets/img/orden-tacos.jpg",
     items: [
-      { id: "ord4-pastor", name: "Orden Pastor", price: 80, image: "assets/img/orden-tacos.jpg" },
-      { id: "ord4-chorizo", name: "Orden Chorizo", price: 80, image: "assets/img/orden-tacos.jpg" },
-      { id: "ord4-chuleta", name: "Orden Chuleta (puerco)", price: 80, image: "assets/img/orden-tacos.jpg" },
-      { id: "ord4-bistec-nopal", name: "Orden Bistec c/nopal", price: 80, image: "assets/img/orden-tacos.jpg" },
-      { id: "ord4-campechano", name: "Orden Campechano", price: 85, image: "assets/img/orden-tacos.jpg" },
-      { id: "ord4-combinado", name: "Orden Combinado (bistec con pastor)", price: 85, image: "assets/img/orden-tacos.jpg" },
-      { id: "ord4-pollo", name: "Orden Pollo", price: 85, image: "assets/img/orden-tacos.jpg" },
-      { id: "ord4-bistec", name: "Orden Bistec", price: 85, image: "assets/img/orden-tacos.jpg" },
-      { id: "ord4-costilla", name: "Orden Costilla", price: 90, image: "assets/img/orden-tacos.jpg" },
-      { id: "ord4-arrachera-otra", name: "Orden Arrachera c/otra carne", price: 95, image: "assets/img/orden-tacos.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
-      { id: "ord4-arrachera", name: "Orden Arrachera", price: 120, image: "assets/img/orden-tacos.jpg" }
+      { id: "ord4-pastor", name: "Orden de 4 tacos c/papa - Pastor", price: 80, image: "assets/img/orden-tacos.jpg" },
+      { id: "ord4-chorizo", name: "Orden de 4 tacos c/papa - Chorizo", price: 80, image: "assets/img/orden-tacos.jpg" },
+      { id: "ord4-chuleta", name: "Orden de 4 tacos c/papa - Chuleta (puerco)", price: 80, image: "assets/img/orden-tacos.jpg" },
+      { id: "ord4-bistec-nopal", name: "Orden de 4 tacos c/papa - Bistec c/nopal", price: 80, image: "assets/img/orden-tacos.jpg" },
+      { id: "ord4-campechano", name: "Orden de 4 tacos c/papa - Campechano", price: 85, image: "assets/img/orden-tacos.jpg" },
+      { id: "ord4-combinado", name: "Orden de 4 tacos c/papa - Combinado (bistec con pastor)", price: 85, image: "assets/img/orden-tacos.jpg" },
+      { id: "ord4-pollo", name: "Orden de 4 tacos c/papa - Pollo", price: 85, image: "assets/img/orden-tacos.jpg" },
+      { id: "ord4-bistec", name: "Orden de 4 tacos c/papa - Bistec", price: 85, image: "assets/img/orden-tacos.jpg" },
+      { id: "ord4-costilla", name: "Orden de 4 tacos c/papa - Costilla", price: 90, image: "assets/img/orden-tacos.jpg" },
+      { id: "ord4-arrachera-otra", name: "Orden de 4 tacos c/papa - Arrachera c/otra carne", price: 95, image: "assets/img/orden-tacos.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
+      { id: "ord4-arrachera", name: "Orden de 4 tacos c/papa - Arrachera", price: 120, image: "assets/img/orden-tacos.jpg" }
     ]
   },
   {
     id: "ordenes-queso",
-    name: "Órdenes c/Queso y Papa",
-    subtitle: "Con queso fundido y papa asada",
+    name: "Órdenes de 4 Tacos c/Queso y Papa",
+    subtitle: "Incluye 4 tacos con queso fundido y papa asada",
     image: "assets/img/orden-queso.jpg",
     items: [
-      { id: "ordq-pastor", name: "Orden c/Queso Pastor", price: 90, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-chorizo", name: "Orden c/Queso Chorizo", price: 90, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-chuleta", name: "Orden c/Queso Chuleta (puerco)", price: 90, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-bistec-nopal", name: "Orden c/Queso Bistec c/nopal", price: 90, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-campechano", name: "Orden c/Queso Campechano", price: 95, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-combinado", name: "Orden c/Queso Combinado (bistec con pastor)", price: 95, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-pollo", name: "Orden c/Queso Pollo", price: 95, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-bistec", name: "Orden c/Queso Bistec", price: 95, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-pastor-champinon", name: "Orden c/Queso Pastor champiñón", price: 95, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-chuleta-tocino", name: "Orden c/Queso Chuleta tocino", price: 95, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-costilla", name: "Orden c/Queso Costilla", price: 100, image: "assets/img/orden-queso.jpg" },
-      { id: "ordq-arrachera-otra", name: "Orden c/Queso Arrachera c/otra carne", price: 105, image: "assets/img/orden-queso.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
-      { id: "ordq-arrachera", name: "Orden c/Queso Arrachera", price: 130, image: "assets/img/orden-queso.jpg" }
+      { id: "ordq-pastor", name: "Orden de 4 tacos c/queso y papa - Pastor", price: 90, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-chorizo", name: "Orden de 4 tacos c/queso y papa - Chorizo", price: 90, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-chuleta", name: "Orden de 4 tacos c/queso y papa - Chuleta (puerco)", price: 90, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-bistec-nopal", name: "Orden de 4 tacos c/queso y papa - Bistec c/nopal", price: 90, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-campechano", name: "Orden de 4 tacos c/queso y papa - Campechano", price: 95, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-combinado", name: "Orden de 4 tacos c/queso y papa - Combinado (bistec con pastor)", price: 95, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-pollo", name: "Orden de 4 tacos c/queso y papa - Pollo", price: 95, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-bistec", name: "Orden de 4 tacos c/queso y papa - Bistec", price: 95, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-pastor-champinon", name: "Orden de 4 tacos c/queso y papa - Pastor champiñón", price: 95, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-chuleta-tocino", name: "Orden de 4 tacos c/queso y papa - Chuleta tocino", price: 95, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-costilla", name: "Orden de 4 tacos c/queso y papa - Costilla", price: 100, image: "assets/img/orden-queso.jpg" },
+      { id: "ordq-arrachera-otra", name: "Orden de 4 tacos c/queso y papa - Arrachera c/otra carne", price: 105, image: "assets/img/orden-queso.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
+      { id: "ordq-arrachera", name: "Orden de 4 tacos c/queso y papa - Arrachera", price: 130, image: "assets/img/orden-queso.jpg" }
     ]
   },
   {
@@ -79,17 +79,17 @@ const MENU_CATEGORIES = [
     subtitle: "Preparados al momento con queso",
     image: "assets/img/alambre.jpg",
     items: [
-      { id: "alam-pastor", name: "Alambre pastor", price: 110, image: "assets/img/alambre.jpg" },
-      { id: "alam-bistec", name: "Alambre bistec", price: 110, image: "assets/img/alambre.jpg" },
-      { id: "alam-chuleta", name: "Alambre chuleta (de puerco)", price: 110, image: "assets/img/alambre.jpg" },
-      { id: "alam-pollo", name: "Alambre pollo", price: 110, image: "assets/img/alambre.jpg" },
-      { id: "alam-combinado", name: "Alambre combinado", price: 110, image: "assets/img/alambre.jpg" },
-      { id: "alam-campechano", name: "Alambre campechano", price: 110, image: "assets/img/alambre.jpg" },
-      { id: "alam-hawaiano", name: "Alambre hawaiano", price: 110, image: "assets/img/alambre.jpg" },
-      { id: "alam-especial", name: "Alambre especial", price: 110, image: "assets/img/alambre.jpg" },
-      { id: "alam-costilla", name: "Alambre de costilla", price: 110, image: "assets/img/alambre.jpg" },
-      { id: "alam-arrachera-otra", name: "Alambre arrachera con otra carne", price: 130, image: "assets/img/alambre.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
-      { id: "alam-arrachera", name: "Alambre arrachera", price: 160, image: "assets/img/alambre.jpg" }
+      { id: "alam-pastor", name: "Alambre c/queso - Pastor", price: 110, image: "assets/img/alambre.jpg" },
+      { id: "alam-bistec", name: "Alambre c/queso - Bistec", price: 110, image: "assets/img/alambre.jpg" },
+      { id: "alam-chuleta", name: "Alambre c/queso - Chuleta (de puerco)", price: 110, image: "assets/img/alambre.jpg" },
+      { id: "alam-pollo", name: "Alambre c/queso - Pollo", price: 110, image: "assets/img/alambre.jpg" },
+      { id: "alam-combinado", name: "Alambre c/queso - Combinado", price: 110, image: "assets/img/alambre.jpg" },
+      { id: "alam-campechano", name: "Alambre c/queso - Campechano", price: 110, image: "assets/img/alambre.jpg" },
+      { id: "alam-hawaiano", name: "Alambre c/queso - Hawaiano", price: 110, image: "assets/img/alambre.jpg" },
+      { id: "alam-especial", name: "Alambre c/queso - Especial", price: 110, image: "assets/img/alambre.jpg" },
+      { id: "alam-costilla", name: "Alambre c/queso - Costilla", price: 110, image: "assets/img/alambre.jpg" },
+      { id: "alam-arrachera-otra", name: "Alambre c/queso - Arrachera con otra carne", price: 130, image: "assets/img/alambre.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
+      { id: "alam-arrachera", name: "Alambre c/queso - Arrachera", price: 160, image: "assets/img/alambre.jpg" }
     ]
   },
   {
@@ -98,14 +98,14 @@ const MENU_CATEGORIES = [
     subtitle: "En tortilla de harina con queso",
     image: "assets/img/sincronizada.jpg",
     items: [
-      { id: "sinc-pastor", name: "Sinc. c/pastor", price: 60, image: "assets/img/sincronizada.jpg" },
-      { id: "sinc-bistec", name: "Sinc. c/bistec", price: 60, image: "assets/img/sincronizada.jpg" },
-      { id: "sinc-chorizo", name: "Sinc. c/chorizo", price: 60, image: "assets/img/sincronizada.jpg" },
-      { id: "sinc-pollo", name: "Sinc. c/pollo", price: 60, image: "assets/img/sincronizada.jpg" },
-      { id: "sinc-champinones", name: "Sinc. c/champiñones", price: 60, image: "assets/img/sincronizada.jpg" },
-      { id: "sinc-hawaiana", name: "Sinc. hawaiana (pastor c/piña)", price: 60, image: "assets/img/sincronizada.jpg" },
-      { id: "sinc-costilla", name: "Sinc. c/costilla", price: 65, image: "assets/img/sincronizada.jpg" },
-      { id: "sinc-arrachera", name: "Sinc. c/arrachera", price: 95, image: "assets/img/sincronizada.jpg" }
+      { id: "sinc-pastor", name: "Sincronizada c/pastor", price: 60, image: "assets/img/sincronizada.jpg" },
+      { id: "sinc-bistec", name: "Sincronizada c/bistec", price: 60, image: "assets/img/sincronizada.jpg" },
+      { id: "sinc-chorizo", name: "Sincronizada c/chorizo", price: 60, image: "assets/img/sincronizada.jpg" },
+      { id: "sinc-pollo", name: "Sincronizada c/pollo", price: 60, image: "assets/img/sincronizada.jpg" },
+      { id: "sinc-champinones", name: "Sincronizada c/champiñones", price: 60, image: "assets/img/sincronizada.jpg" },
+      { id: "sinc-hawaiana", name: "Sincronizada hawaiana (pastor c/piña)", price: 60, image: "assets/img/sincronizada.jpg" },
+      { id: "sinc-costilla", name: "Sincronizada c/costilla", price: 65, image: "assets/img/sincronizada.jpg" },
+      { id: "sinc-arrachera", name: "Sincronizada c/arrachera", price: 95, image: "assets/img/sincronizada.jpg" }
     ]
   },
   {
@@ -115,13 +115,13 @@ const MENU_CATEGORIES = [
     image: "assets/img/queso-fundido.jpg",
     items: [
       { id: "qf-sencillo", name: "Queso fundido sencillo", price: 55, image: "assets/img/queso-fundido.jpg" },
-      { id: "qf-chorizo", name: "Queso c/chorizo", price: 70, image: "assets/img/queso-fundido.jpg" },
-      { id: "qf-champinones", name: "Queso c/champiñones", price: 70, image: "assets/img/queso-fundido.jpg" },
-      { id: "qf-combinado", name: "Queso combinado (pastor c/bistec)", price: 70, image: "assets/img/queso-fundido.jpg" },
-      { id: "qf-pastor", name: "Queso c/pastor", price: 70, image: "assets/img/queso-fundido.jpg" },
-      { id: "qf-costilla", name: "Queso c/costilla", price: 75, image: "assets/img/queso-fundido.jpg" },
-      { id: "qf-arrachera-otra", name: "Queso c/arrachera y otra carne", price: 90, image: "assets/img/queso-fundido.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
-      { id: "qf-arrachera", name: "Queso c/arrachera", price: 100, image: "assets/img/queso-fundido.jpg" }
+      { id: "qf-chorizo", name: "Queso fundido c/chorizo", price: 70, image: "assets/img/queso-fundido.jpg" },
+      { id: "qf-champinones", name: "Queso fundido c/champiñones", price: 70, image: "assets/img/queso-fundido.jpg" },
+      { id: "qf-combinado", name: "Queso fundido combinado (pastor c/bistec)", price: 70, image: "assets/img/queso-fundido.jpg" },
+      { id: "qf-pastor", name: "Queso fundido c/pastor", price: 70, image: "assets/img/queso-fundido.jpg" },
+      { id: "qf-costilla", name: "Queso fundido c/costilla", price: 75, image: "assets/img/queso-fundido.jpg" },
+      { id: "qf-arrachera-otra", name: "Queso fundido c/arrachera y otra carne", price: 90, image: "assets/img/queso-fundido.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
+      { id: "qf-arrachera", name: "Queso fundido c/arrachera", price: 100, image: "assets/img/queso-fundido.jpg" }
     ]
   },
   {
@@ -181,18 +181,18 @@ const MENU_CATEGORIES = [
     subtitle: "Papas al horno rellenas",
     image: "assets/img/papa-rellena.jpg",
     items: [
-      { id: "papa-mantequilla", name: "Papa c/mantequilla", price: 27, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-queso", name: "Papa c/queso", price: 55, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-pastor", name: "Papa c/pastor y queso", price: 85, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-bistec", name: "Papa c/bistec y queso", price: 85, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-chorizo", name: "Papa c/chorizo y queso", price: 85, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-champinones", name: "Papa c/champiñones y queso", price: 85, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-combinada", name: "Papa combinada c/queso", price: 85, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-hawaiana", name: "Papa hawaiana", price: 85, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-costilla", name: "Papa c/costilla y queso", price: 90, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-especial", name: "Papa especial", price: 90, image: "assets/img/papa-rellena.jpg" },
-      { id: "papa-arrachera-otra", name: "Papa de arrachera c/otra carne y queso", price: 90, image: "assets/img/papa-rellena.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
-      { id: "papa-arrachera", name: "Papa c/arrachera y queso", price: 110, image: "assets/img/papa-rellena.jpg" }
+      { id: "papa-mantequilla", name: "Papa rellena c/mantequilla", price: 27, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-queso", name: "Papa rellena c/queso", price: 55, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-pastor", name: "Papa rellena c/pastor y queso", price: 85, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-bistec", name: "Papa rellena c/bistec y queso", price: 85, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-chorizo", name: "Papa rellena c/chorizo y queso", price: 85, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-champinones", name: "Papa rellena c/champiñones y queso", price: 85, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-combinada", name: "Papa rellena combinada c/queso", price: 85, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-hawaiana", name: "Papa rellena hawaiana", price: 85, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-costilla", name: "Papa rellena c/costilla y queso", price: 90, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-especial", name: "Papa rellena especial", price: 90, image: "assets/img/papa-rellena.jpg" },
+      { id: "papa-arrachera-otra", name: "Papa rellena de arrachera c/otra carne y queso", price: 90, image: "assets/img/papa-rellena.jpg", optionLabel: "Otra carne", options: OTHER_MEAT_OPTIONS },
+      { id: "papa-arrachera", name: "Papa rellena c/arrachera y queso", price: 110, image: "assets/img/papa-rellena.jpg" }
     ]
   },
   {
@@ -201,11 +201,11 @@ const MENU_CATEGORIES = [
     subtitle: "Complementos para tu orden",
     image: "assets/img/extras.jpg",
     items: [
-      { id: "ext-nopalitos", name: "Orden de nopalitos", price: 30, image: "assets/img/extras.jpg" },
-      { id: "ext-cebollitas", name: "Cebollitas", price: 25, image: "assets/img/extras.jpg" },
-      { id: "ext-cebollitas-esp", name: "Cebollitas especiales", price: 35, image: "assets/img/extras.jpg" },
-      { id: "ext-frijoles", name: "Frijoles Charro", price: 30, image: "assets/img/extras.jpg" },
-      { id: "ext-tortillas-harina", name: "Orden de tortilla de harina 5 pzas", price: 10, image: "assets/img/extras.jpg" }
+      { id: "ext-nopalitos", name: "Orden extra de nopalitos", price: 30, image: "assets/img/extras.jpg" },
+      { id: "ext-cebollitas", name: "Orden extra de cebollitas", price: 25, image: "assets/img/extras.jpg" },
+      { id: "ext-cebollitas-esp", name: "Orden extra de cebollitas especiales", price: 35, image: "assets/img/extras.jpg" },
+      { id: "ext-frijoles", name: "Frijoles Charros", price: 30, image: "assets/img/extras.jpg" },
+      { id: "ext-tortillas-harina", name: "Orden de tortilla de harina (5 pzas)", price: 10, image: "assets/img/extras.jpg" }
     ]
   }
 ];
